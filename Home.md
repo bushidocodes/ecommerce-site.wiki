@@ -3,14 +3,15 @@ Welcome to the cookie-monsters wiki!
 
 # Sequelize Model Stuff
 
-Products
-  name
-  description
-  price
-  quantityInStock
-  photo
-  ---
-  category [hasOneOrMany]
+## Products
+### Attributes
+*  name
+*  description
+*  price
+*  quantityInStock
+*  photo
+### Relationships
+*  category [hasOneOrMany]
 
 Category
   ID
