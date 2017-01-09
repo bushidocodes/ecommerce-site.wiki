@@ -16,13 +16,13 @@ Sugar cookies with cinnamon. Enjoy with high tea.
 ## White Chocolate & Macadamia Nut
 Let's be clear: white chocolate is not really chocolate. 
 
-### Gingerbread
+## Gingerbread
 Great all year round!
 
-### Salted Caramel Chocolate Chip Cookie
+## Salted Caramel Chocolate Chip Cookie
 For the hipsters out there.
 
-### Black & White Cookie
+## Black & White Cookie
 The race relations cookie made famous by Jerry Seinfeld.
 
 10 total
