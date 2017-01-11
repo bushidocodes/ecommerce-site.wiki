@@ -1,3 +1,6 @@
+## Chocolate Chip
+The classic. Enjoy with a tall glass of cold milk.
+
 ## Chocolate Chip w/Walnuts
 The classic favorite but good for your brain. Healthy!
 
